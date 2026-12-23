@@ -1,9 +1,13 @@
 # NYT Bestseller React Application
 
-An example react application, which displays the current most successful books according to the New York Times. The information gets pulled from the [NYT Developer API](https://developer.nytimes.com/apis) and is displayed using reactjs and [tailwind-css](https://tailwindcss.com/) with a focus on a responsive and minimal design.
+A React and Tailwind CSS app displaying six New York Times Best Seller lists from December 20, 2026. The [archived NYT data](https://github.com/cm-fy/best-sellers-nyt-cache/blob/8cfafb388d2d8d254f268af2e2156596bc089115/nyt/overview.json) is bundled in [src/books.json](src/books.json). The lists are static and require no API key.
 
 ![Screenshot](https://i.postimg.cc/cLWTf9Kv/image.png)
 
-### You can visit a [demo here](https://blissful-knuth-c26449.netlify.app/)
+[View the site on GitHub Pages](https://geisterzeit.github.io/nyt-bestseller-ui/)
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/165293d5-1650-4337-823e-e8ec0794b512/deploy-status)](https://app.netlify.com/sites/blissful-knuth-c26449/deploys)
+## Deployment
+
+GitHub Actions publishes the site on pushes to `master` and manual runs of the Pages workflow.
+
+For local development use Node 22 and Yarn Classic. Run `yarn install --frozen-lockfile`, then `NODE_OPTIONS=--openssl-legacy-provider yarn start`.

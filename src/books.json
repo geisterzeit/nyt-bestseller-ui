@@ -1,0 +1,614 @@
+[
+  [
+    {
+      "rank": 1,
+      "title": "PROJECT HAIL MARY",
+      "author": "Andy Weir",
+      "description": "Ryland Grace awakes from a long sleep alone and far from home, and the fate of humanity rests on his shoulders; the basis of the movie.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217374274.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GTD7TC9V?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 2,
+      "title": "THE CALAMITY CLUB",
+      "author": "Kathryn Stockett",
+      "description": "As things get tougher during the Depression, several women look for ways to improve their circumstances.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781954118812.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1954118813?tag=thenewyorktim-20&linkCode=osi&th=1&psc=1"
+    },
+    {
+      "rank": 3,
+      "title": "A COURT OF SPLINTERED HARMONY",
+      "author": "Sarah J. Maas",
+      "description": "The sixth book in the \"Court of Thorns and Roses\" series. Former alliances must be restored to fight the threat of Koschei the Deathless.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781639739134.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1639739130?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 4,
+      "title": "VINE OF HEARTS",
+      "author": "Julie Soto",
+      "description": "The second book in the Evermore trilogy. Briony forms a tricky alliance with a former enemy and uses cunning in faraway courts.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781538771259.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/153877125X?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 5,
+      "title": "WHALE HARBOR",
+      "author": "Mary Beth Keane",
+      "description": "After a tragedy in Ireland in the 1960s, a father chooses to send his 11 grieving sons in different directions.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668224632.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1668224631?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 6,
+      "title": "THE FRENCH ILLUSION",
+      "author": "John Grisham",
+      "description": "When a couple is kidnapped during a honeymoon trip in the French countryside, a young lawyer is used as part of a C.I.A. operation.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780385550543.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0385550545?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 7,
+      "title": "DUNGEON CRAWLER CARL",
+      "author": "Matt Dinniman",
+      "description": "A Coast Guard vet named Carl and his ex-girlfriend’s cat, Princess Donut, are trapped in a fantasy dungeon.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217192199.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GSJ5HZCR?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 8,
+      "title": "MAD MABEL",
+      "author": "Sally Hepworth",
+      "description": "An elderly woman who was once Australia’s youngest convicted murderer tries to keep her previous life hidden.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250284549.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1250284546?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 9,
+      "title": "PECULIAR STARS",
+      "author": "Rebecca Yarros",
+      "description": "After a tragedy during a storm, Callista is stranded on an island, where she develops a relationship with her fiancé’s cousin.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781662545634.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1662545630?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 10,
+      "title": "RED, WHITE & ROYAL BLUE: THE PRIVATE CORRESPONDENCE",
+      "author": "Casey McQuiston",
+      "description": "Alex and Henry’s relationship is chronicled through handwritten letters, journals and other ephemera over two decades.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250481801.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1250481805?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 11,
+      "title": "THE PIRATE QUEEN",
+      "author": "Ariel Lawhon",
+      "description": "In 16th-century Ireland, Grace O’Malley endures betrayal and hardship before leading a fleet of ships to defend her land.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780385550345.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0385550340?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 12,
+      "title": "YESTERYEAR",
+      "author": "Caro Claire Burke",
+      "description": "Natalie Heller Mills, a privileged tradwife social media influencer, wakes up to find she is living in the comparatively difficult reality of 1855.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593804216.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/059380421X?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 13,
+      "title": "THE DUNGEON ANARCHIST'S COOKBOOK",
+      "author": "Matt Dinniman",
+      "description": "The third book in the \"Dungeon Crawler Carl\" series. Carl and Donut are up against a subway system filled with monsters.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593820285.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0593820282?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 14,
+      "title": "THE WITCH",
+      "author": "Freida McFadden",
+      "description": "Circumstances force Julia Barlow to retreat to her family’s estate, which contains the dark energy of a 1692 witchcraft execution.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781464249648.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1464249644?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 15,
+      "title": "THRESHING DAY",
+      "author": "Rebecca Yarros",
+      "description": "Thirteen short stories, set in the Empyrean world, in which cadets compete to earn the bond of a dragon.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781682818091.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1682818098?tag=thenewyorktim-20"
+    }
+  ],
+  [
+    {
+      "rank": 1,
+      "title": "THE STEPS",
+      "author": "Sylvester Stallone",
+      "description": "The Hollywood icon describes the challenges he encountered during his childhood and the start of his career.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063443914.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0063443910?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 2,
+      "title": "SECRETS",
+      "author": "Bob Woodward with Claire McMullen",
+      "description": "A revealing memoir by the two-time Pulitzer Prize-winning journalist, who is an associate editor at The Washington Post.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668008232.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1668008238?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 3,
+      "title": "DEPARTMENT OF FATE",
+      "author": "Rachel Maddow",
+      "description": "The MS Now host details the complicated history of the United States Department of Justice over nearly 150 years.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593444542.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/059344454X?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 4,
+      "title": "IN THE SHADOW OF EIGHT",
+      "author": "Collin Gosselin with Allie Kingsley Baker",
+      "description": "A dark tell-all by one of the sextuplets from the reality TV series “Jon & Kate Plus 8.”",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781538784723.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1538784726?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 5,
+      "title": "PROMISE ME, AMERICA",
+      "author": "Joe Biden",
+      "description": "In his presidential memoir, Biden evaluates how he dealt with difficulties he encountered while serving in the White House.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780316598484.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0316598488?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 6,
+      "title": "COUNTDOWN BATTLE OF THE BULGE",
+      "author": "Chris Wallace with Mitch Weiss",
+      "description": "A portrayal of Germany’s major offensive against Allied forces on the Western Front over 40 days during World War II.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593852224.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0593852222?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 7,
+      "title": "THIS VAST ENTERPRISE",
+      "author": "Craig Fehrman",
+      "description": "A revisionist history of the Lewis and Clark expedition viewed from the perspectives of 10 people connected to it.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781982174248.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1982174242?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 8,
+      "title": "IN THE ROOM",
+      "author": "David Hume Kennerly",
+      "description": "A collection of the Pulitzer Prize–winning photographer’s work over six decades.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780847877133.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0847877132?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 9,
+      "title": "VIBE",
+      "author": "Adam Grant",
+      "description": "The author of “Think Again” delves into what might reinforce the strengths or exacerbate the weaknesses of bonds within relationships.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217059706.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GPHPNZ14?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 10,
+      "title": "LONDON FALLING",
+      "author": "Patrick Radden Keefe",
+      "description": "The author of “Say Nothing” details the efforts by the parents of a 19-year-old Londoner to uncover the truth about his mysterious death and secret life.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780385548533.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0385548532?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 11,
+      "title": "THE BOOK OF VALOR",
+      "author": "Martha MacCallum",
+      "description": "The Fox News anchor and author of “Unknown Valor” portrays a selection of arduous moments in American history.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063574199.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0063574195?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 12,
+      "title": "THE ANXIOUS GENERATION",
+      "author": "Jonathan Haidt",
+      "description": "A co-author of “The Coddling of the American Mind” looks at the mental health impacts that a phone-based life has on children.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593655030.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0593655036?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 13,
+      "title": "SWAN SONG",
+      "author": "Charles Spencer",
+      "description": "The ninth Earl Spencer shares personal stories about his sister, Diana, from childhood through her untimely death.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217379743.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GZ6YK1L6?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 14,
+      "title": "SO ORDERED",
+      "author": "Samuel A. Alito Jr",
+      "description": "An associate justice of the United States Supreme Court defines his approach to the Constitution and describes what he considers threats to our liberties.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781541608252.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1541608259?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 15,
+      "title": "CRYING ON THE KITCHEN FLOOR",
+      "author": "Trisha Paytas",
+      "description": "The actress and social media influencer reveals how she navigated the highs and lows of her pursuit of fame.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781538781173.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1538781174?tag=thenewyorktim-20"
+    }
+  ],
+  [
+    {
+      "rank": 1,
+      "title": "REAL WEALTH",
+      "author": "Tyler Gardner",
+      "description": "",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781324124412.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1324124415?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 2,
+      "title": "SIMPLY INA",
+      "author": "Ina Garten",
+      "description": "",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593234174.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0593234170?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 3,
+      "title": "THE LET THEM THEORY",
+      "author": "Mel Robbins and Sawyer Robbins",
+      "description": "",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781401971366.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1401971369?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 4,
+      "title": "CONTEND",
+      "author": "Philip Anthony Mitchell",
+      "description": "",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781400356829.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1400356822?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 5,
+      "title": "FROM CROOK TO COOK",
+      "author": "Snoop Dogg with Ryan Ford",
+      "description": "",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781452179612.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1452179611?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 6,
+      "title": "TODAY WE ARE COOKING...",
+      "author": "Tini Younger",
+      "description": "",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217035410.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GK74W9YM?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 7,
+      "title": "ATOMIC HABITS",
+      "author": "James Clear",
+      "description": "",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780735211292.jpg",
+      "amazon_product_url": "https://www.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 8,
+      "title": "THE ANGELS AMONG US",
+      "author": "Marc Siegel",
+      "description": "",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063587243.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0063587246?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 9,
+      "title": "PROTOCOLS",
+      "author": "Andrew D. Huberman with Jessica Wapner",
+      "description": "",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668032145.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1668032147?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 10,
+      "title": "DON'T BELIEVE EVERYTHING YOU THINK, EXPANDED EDITION",
+      "author": "Joseph Nguyen",
+      "description": "",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798893310153.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/B0D47VYQMY?tag=thenewyorktim-20"
+    }
+  ],
+  [
+    {
+      "rank": 1,
+      "title": "A SPRINKLE IN TIME",
+      "author": "Dav Pilkey",
+      "description": "The 15th book in the Dog Man series. The villain Grampa, the Space Cuties and Professor Puddin’ Pop make some mischief and mayhem involving time and space.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781546199359.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1546199357?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 2,
+      "title": "BABY-SITTERS ON BOARD!",
+      "author": "Ann M. Martin",
+      "description": "The Baby-sitters Club have a summer adventure that includes a flight to Florida, a cruise to the Bahamas and three days at an amusement park.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781546174363.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1546174362?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 3,
+      "title": "DUNGEON CRAWLER CARL, VOL. 1",
+      "author": "Tevagah",
+      "description": "Carl is stuck with his ex-girlfriend’s cat, Donut, on a dangerous alien game show.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781638493655.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1638493650?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 4,
+      "title": "DUNGEON CRAWLER CARL, VOL. 2",
+      "author": "Tevagah",
+      "description": "Difficult characters might make it tricky for Carl and Princess Donut to get to the second floor.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781638494812.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1638494819?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 5,
+      "title": "WARRIORS: THE NEW PROPHECY",
+      "author": "Erin Hunter",
+      "description": "The novels “Midnight” and “Moonrise” are adapted into a graphic novel by Gibson Twist.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063450882.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0063450887?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 6,
+      "title": "BIG JIM BELIEVES",
+      "author": "Dav Pilkey",
+      "description": "The 14th book in the Dog Man series. The Space Cuties From Space return and discover the city has changed.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781546176183.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1546176187?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 7,
+      "title": "JUJUTSU KAISEN, VOL. 1",
+      "author": "Gege Akutami",
+      "description": "The athletic Yuji Itadori chooses to spend his time with members of the Occult Research Club, who unseal a cursed object.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781974710027.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1974710025?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 8,
+      "title": "WARRIORS: THE PROPHECIES BEGIN",
+      "author": "Erin Hunter",
+      "description": "A graphic novel adaptation of \"Into the Wild\" and \"Fire and Ice.\"",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063203877.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0063203871?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 9,
+      "title": "DOG MAN",
+      "author": "Dav Pilkey",
+      "description": "A dog’s head is combined with a policeman’s body to create this hybrid supercop hound.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781338741032.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1338741039?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 10,
+      "title": "WARRIORS: THE PROPHECIES BEGIN #3",
+      "author": "Erin Hunter",
+      "description": "A graphic novel adaptation of “A Dangerous Path” and “The Darkest Hour.”",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063203938.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0063203936?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 11,
+      "title": "THE WEB OF WAR",
+      "author": "Nathan Hale",
+      "description": "The 14th book in the Hazardous Tales series. Turning points in World War II, such as the operation known as D-Day, are told in this graphic novel.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781419773211.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1419773216?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 12,
+      "title": "ONE PIECE, VOL. 113",
+      "author": "Eiichiro Oda",
+      "description": "Monkey D. Luffy and his crew battle the Holy Knights of the World Government, who use an unusual power on the children of the giants.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781974766703.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1974766705?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 13,
+      "title": "FIRST CRUSH",
+      "author": "Cassandra Calin",
+      "description": "The second book in the series “The New Girl.” Someone has feelings for Lia while she hopes to get the attention of Julien.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781338762488.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1338762486?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 14,
+      "title": "WARRIORS: THE PROPHECIES BEGIN #2",
+      "author": "Erin Hunter",
+      "description": "A graphic novel adaptation of “Forest of Secrets\" and “Rising Storm.”",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063203907.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/006320391X?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 15,
+      "title": "BABY-SITTERS LITTLE SISTER: KAREN’S NEW YEAR",
+      "author": "Ann M. Martin",
+      "description": "Karen seems to be the only one keeping her New Year’s promises.",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781546135401.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1546135405?tag=thenewyorktim-20"
+    }
+  ],
+  [
+    {
+      "rank": 1,
+      "title": "RISING THUNDER",
+      "author": "Neal Shusterman",
+      "description": "In this prequel to \"Scythe,\" the complicated origins of the Thunderhead are revealed. (Ages 12 and up)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781665972086.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1665972084?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 2,
+      "title": "TRUST FALL",
+      "author": "Lynn Painter",
+      "description": "As a condition of a surprise inheritance, a small-town Nebraskan girl and her family move to New York City. (Ages 14 and up)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798347100217.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GPNMBRHV?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 3,
+      "title": "THE WAY THINGS WORK: NEWLY REVISED EDITION",
+      "author": "David Macaulay",
+      "description": "A look at how technology impacts our lives. (Ages 11 to 15)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780544824386.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0544824385?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 4,
+      "title": "THE SIXTH FACTION",
+      "author": "Veronica Roth",
+      "description": "When Beatrice Prior’s choosing ceremony is interrupted by rebels, her life is changed. (Ages 13 and up)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063462540.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0063462540?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 5,
+      "title": "THE LAST KING OF FAERIE",
+      "author": "Cassandra Clare",
+      "description": "When Drusilla Blackthorn is kidnapped by Prince Ash Morgenstern and taken to the land of Faerie, she uncovers a dangerous plot. (Ages 14 and up)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593903476.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0593903471?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 6,
+      "title": "MY UNFAMILIAR",
+      "author": "Mara Rutherford",
+      "description": "A mage named Bastian Triplehorn gets more than he bargains for when he confers with a female matchmaker for familiars. (Ages 13 to 18)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250359902.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1250359902?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 7,
+      "title": "WINGS OF REVERIE",
+      "author": "Anna Bright",
+      "description": "Periwinkle and Weaver embark on a quest to find the magic tools to save the Pixie Dust Tree. (Ages 12 and up)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780736447362.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0736447369?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 8,
+      "title": "SCORPION DEEP",
+      "author": "CG Drews",
+      "description": "Jonathan Covey performs a ritual that awakens the god Scorpion Deep, which he later regrets. (Ages 13 to 18)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250376312.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1250376319?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 9,
+      "title": "THE POOLS",
+      "author": "E. Lockhart",
+      "description": "In a small New England town known for its natural hot springs, five people go for a swim and a horrific event takes place. (Ages 12 and up)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593904121.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0593904125?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 10,
+      "title": "OUR STRANGE DUET",
+      "author": "Erin A. Craig",
+      "description": "Christine Daaé is visited by the Opera Ghost. Inspired by “The Phantom of the Opera.” (Ages 12 and up)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217124183.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GJ3M4C4P?tag=thenewyorktim-20"
+    }
+  ],
+  [
+    {
+      "rank": 1,
+      "title": "THE HUNGER GAMES",
+      "author": "Suzanne Collins",
+      "description": "In a dystopia, a girl fights for survival on live TV. (Ages 12 and up)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781546171607.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1546171606?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 2,
+      "title": "DIARY OF A WIMPY KID",
+      "author": "Jeff Kinney",
+      "description": "The travails and challenges of adolescence. (Ages 9 to 12)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781419782701.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1419782703?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 3,
+      "title": "HARRY POTTER",
+      "author": "J.K. Rowling",
+      "description": "A wizard hones his conjuring skills in the service of fighting evil. (Ages 10 and up)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780545791441.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0545791448?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 4,
+      "title": "PERCY JACKSON & THE OLYMPIANS",
+      "author": "Rick Riordan",
+      "description": "A boy battles mythological monsters. (Ages 9 to 12)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781368051477.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1368051472?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 5,
+      "title": "THE WILD ROBOT",
+      "author": "Peter Brown",
+      "description": "Roz the robot adapts to her surroundings on a remote, wild island. (Ages 7 to 12)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780316382007.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0316382000?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 6,
+      "title": "I SURVIVED",
+      "author": "Lauren Tarshis",
+      "description": "Youngsters' tales of living through dangerous historical events. (Ages 9 to 11)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781338565850.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/1338565850?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 7,
+      "title": "THE TWILIGHT SAGA",
+      "author": "Stephenie Meyer",
+      "description": "Vampires and werewolves and their intrigues in high school. (Ages 12 and up)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780316587266.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0316587265?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 8,
+      "title": "THE NATURALS",
+      "author": "Jennifer Lynn Barnes",
+      "description": "Cassie Hobbes joins the Naturals, an F.B.I. program for teens with intrinsic crime-solving abilities. (Ages 12 to 17)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780316556613.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0316556610?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 9,
+      "title": "THE INHERITANCE GAMES",
+      "author": "Jennifer Lynn Barnes",
+      "description": "Avery Grambs tries to figure out why an inheritance from a stranger was bestowed upon her. (Ages 12 to 18)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780316581714.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/0316581712?tag=thenewyorktim-20"
+    },
+    {
+      "rank": 10,
+      "title": "DORK DIARIES",
+      "author": "Rachel Renée Russell",
+      "description": "Nikki Maxwell navigates the halls of middle school. (Ages 9 to 13)",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781665988384.jpg",
+      "amazon_product_url": "https://www.amazon.com/dp/166598838X?tag=thenewyorktim-20"
+    }
+  ]
+]
